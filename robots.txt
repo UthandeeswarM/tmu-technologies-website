@@ -1,0 +1,9 @@
+# TMU Technologies — robots.txt
+# https://www.tmutechnologies.com/robots.txt
+
+User-agent: *
+Allow: /
+
+Disallow: /404.html
+
+Sitemap: https://www.tmutechnologies.com/sitemap.xml
